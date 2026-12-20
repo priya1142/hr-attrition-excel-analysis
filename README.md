@@ -25,5 +25,5 @@ IBM HR Analytics Employee Attrition dataset (Kaggle): 1,470 employees, 35 column
 Excel (Pivot Tables, formulas such as IF, COUNTA, COUNTIF, charts), AI assistance for guidance. All numbers were checked against the raw data.
 
 ## Files
-- `HR Attrition Analysis.xlsx.xlsx: raw data, data check, pivot tables and dashboard
-- `dashboard.png(2)`: dashboard screenshot
+- `HR Attrition Analysis.xlsx raw data, data check, pivot tables and dashboard
+- `dashboard.png dashboard screenshot
